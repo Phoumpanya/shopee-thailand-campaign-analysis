@@ -10,6 +10,7 @@ to answer the question "Are campaigns like 11.11 and 12.12 truly worth it?"
 - **Python** (Pandas, NumPy) — Advanced Analytics
 - **Power BI** — Dashboard & Visualization
 
+## Data source: public Shopee Thailand dataset on Kaggle. It is not Shopee's internal data.
 ## 📊 Dataset
 - Orders: 300,000 rows
 - Order Items: 480,481 rows
@@ -27,8 +28,9 @@ to answer the question "Are campaigns like 11.11 and 12.12 truly worth it?"
 ### 3. Home category is the best seller across all campaigns
 → Recommend prioritizing Home category products in every campaign
 
-### 4. Group A products sell by themselves without campaigns 96.96%
-→ Recommend reducing discounts on Group A products to protect margins
+### 4. Product groups A, B and C all sell mostly on normal days
+Group A sells 96.96% of its revenue on normal days. Groups B and C sell 96.36%.
+→ Campaigns do not change which products sell. Test a smaller discount on a few Group A products before cutting discounts on the whole group.
 
 ### 5. Songkran Sale has the lowest retention rate at 10.3%
 → Recommend adding coupon or follow-up promotions after Songkran
@@ -36,14 +38,6 @@ to answer the question "Are campaigns like 11.11 and 12.12 truly worth it?"
 ### 6. 12.12 Sale has the highest cancellation rate at 36%
 → Recommend improving checkout experience and stock availability during 12.12
 
-## 📁 Project Structure
-```
-shopee-thailand-campaign-analysis/
-├── SQL/          ← 6 SQL Queries
-├── Python/       ← Jupyter Notebook
-├── Data/         ← CSV Output files
-└── Dashboard/    ← Power BI Screenshots
-```
 ## 📈 Dashboard Preview
 ### Marketing Overview
 ![Marketing](Dashboard/Marketing_Campaign.png)
@@ -53,3 +47,5 @@ shopee-thailand-campaign-analysis/
 
 ### Operation & Logistic
 ![Operation](Dashboard/Operation_Logistic.png)
+
+Limit: Normal days cover most of the year, so their share of revenue (96.84%) also reflects how many days they run. Campaign days are few, so totals are not a per-day comparison.
