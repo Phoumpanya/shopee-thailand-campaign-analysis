@@ -1,5 +1,4 @@
--- โจทย์ที่ 4 (Discount & Maintenance Cost Burden): ดึงค่า discount_percent และค่า maintenance_amount (ค่าบำรุงรักษาระบบหลังบ้านช่วงคนถล่มแอป) แยกตามรายแคมเปญ 
-
+-- Question 4 (Discount & Maintenance Cost Burden): Get discount_percent and maintenance_amount (back-end maintenance cost when many users hit the app) for each campaign.
 SELECT
      COALESCE(c.campaign_name, "Normal Day") AS campaign_name,
      COUNT(DISTINCT o.order_id) AS Total_order,
@@ -15,5 +14,4 @@ LEFT JOIN shopee_campaigns_thailand AS c
 WHERE i.item_status = 'Completed'
 GROUP BY c.campaign_name
 ORDER BY Total_Revenue DESC;
-    
 
