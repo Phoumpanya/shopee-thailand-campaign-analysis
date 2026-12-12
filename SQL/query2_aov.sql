@@ -1,5 +1,5 @@
--- โจทย์ที่ 2 (Campaign vs. Organic AOV): ค่าเฉลี่ยต่อบิล (Average Order Value) ในช่วงที่มีการจัดแคมเปญโปรโมชั่น สูงหรือต่ำกว่าการซื้อขายในวันธรรมดา? (ลูกค้าอัดอั้นมาตุนของช่วงเซลจริงไหม)
-
+-- Question 2 (Campaign vs. Organic AOV): Is the Average Order Value during 
+-- promotion campaigns higher or lower than on normal days? (Do customers really stock up during sales?)
 SELECT 
      COALESCE(c.campaign_name, "Normal Day") AS campaign_name,
      COUNT(DISTINCT o.order_id) AS Total_Order,
