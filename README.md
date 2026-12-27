@@ -22,8 +22,9 @@ to answer the question "Are campaigns like 11.11 and 12.12 truly worth it?"
 ### 1. Normal Day dominates total revenue at 96.84%
 → Organic traffic is the main revenue driver, campaigns are supplementary
 
-### 2. 12.12 Sale leads all campaigns with 30.78M revenue
-→ Recommend increasing marketing budget for 12.12 campaign
+### 2. Campaigns have more cancellations than normal days
+Campaigns: 32.16% to 34.90%. Normal days: 28.69%. 12.12 is the highest, and it also earns the most (30.78M).
+→ Find out why orders are cancelled before raising campaign budgets.
 
 ### 3. Home category is the best seller across all campaigns
 → Recommend prioritizing Home category products in every campaign
@@ -32,11 +33,19 @@ to answer the question "Are campaigns like 11.11 and 12.12 truly worth it?"
 Group A sells 96.96% of its revenue on normal days. Groups B and C sell 96.36%.
 → Campaigns do not change which products sell. Test a smaller discount on a few Group A products before cutting discounts on the whole group.
 
-### 5. Songkran Sale has the lowest retention rate at 10.3%
-→ Recommend adding coupon or follow-up promotions after Songkran
+### 5. Many campaign customers come back in December
+9.9, 10.10 and 11.11 customers: 40.0% to 46.3%. December is the busiest month.
+→ Send these customers offers before December.
+### 6. Campaign margin is almost the same as normal days
+Margin after commission and maintenance fees: 92.77% to 92.87%.
+→ These fees do not make campaigns less attractive.
 
-### 6. 12.12 Sale has the highest cancellation rate at 36%
-→ Recommend improving checkout experience and stock availability during 12.12
+- An earlier version called "ROI". It is a margin after fees, because the data has no campaign cost.
+
+## Limits
+- No campaign cost or product cost, so no ROI or true profit.
+- No actual delivery date, so late delivery is not measured.
+- Normal days cover most of the year, so their revenue share is naturally high.
 
 ## 📈 Dashboard Preview
 ### Marketing Overview
